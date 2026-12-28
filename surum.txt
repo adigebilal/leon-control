@@ -1,0 +1,5 @@
+20
+1.0.0
+bfdb568defe3a9d8a57b150f36c914c8cb27deb4975124350e29a7bdff28aaf4
+9211610
+Uygulama artık yeni sürümlerini kendisi buluyor: Ayarlar > Güncelleme.
