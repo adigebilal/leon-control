@@ -1,5 +1,5 @@
-20
-1.0.0
-bfdb568defe3a9d8a57b150f36c914c8cb27deb4975124350e29a7bdff28aaf4
-9211610
-Uygulama artık yeni sürümlerini kendisi buluyor: Ayarlar > Güncelleme.
+21
+1.0.1
+eb33971c3175f6ca9d439281a85cdea70775bafd16e4ef29018b1a6bf8a532a4
+9510686
+Kapı açık uyarısı artık kendi sesini çalıyor (tok vuruş).
