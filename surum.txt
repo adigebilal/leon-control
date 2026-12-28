@@ -1,5 +1,5 @@
-21
-1.0.1
-eb33971c3175f6ca9d439281a85cdea70775bafd16e4ef29018b1a6bf8a532a4
+22
+1.0.2
+a002b18ed6f1ac3a099a1a8e3e816684c99fdf4a132905b33bf706c0556c496e
 9510686
-Kapı açık uyarısı artık kendi sesini çalıyor (tok vuruş).
+Güncelleme denetimi düzeltildi. Kapı açık uyarısı kendi sesini çalıyor (tok vuruş).
