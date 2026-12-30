@@ -1,5 +1,5 @@
-23
-1.0.3
-55f66c664bad74b63ab604e8f95b7249f4615949fc0b75b337bbbdc6c83ff16f
-9830174
-Araç verisi artık ünitenin kendi servisinden okunabilir (root gerekmez)
+24
+1.0.4
+db0eb33c30a825f0fb53af02a6df12571dde84da80c17a2f86a108387fef9825
+9522974
+Stüdyo, Kokpit ve Klasik'te araba yalnızca kapı ya da bagaj açılınca gelir. Güncelleme izin ekranı düzeltmesi.
