@@ -1,5 +1,5 @@
-22
-1.0.2
-a002b18ed6f1ac3a099a1a8e3e816684c99fdf4a132905b33bf706c0556c496e
-9510686
-Güncelleme denetimi düzeltildi. Kapı açık uyarısı kendi sesini çalıyor (tok vuruş).
+23
+1.0.3
+55f66c664bad74b63ab604e8f95b7249f4615949fc0b75b337bbbdc6c83ff16f
+9830174
+Araç verisi artık ünitenin kendi servisinden okunabilir (root gerekmez)
