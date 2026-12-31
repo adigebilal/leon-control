@@ -1,5 +1,5 @@
-24
-1.0.4
-db0eb33c30a825f0fb53af02a6df12571dde84da80c17a2f86a108387fef9825
-9522974
-Stüdyo, Kokpit ve Klasik'te araba yalnızca kapı ya da bagaj açılınca gelir. Güncelleme izin ekranı düzeltmesi.
+25
+1.0.5
+45467a5d8a86b3e44446a3e3afaa4a1fabcc2ecf96db0b5d731faf518cd03021
+9527070
+Kapının sürekli açılıp kapanması düzeltildi.
