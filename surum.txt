@@ -1,5 +1,5 @@
-31
-1.0.11
-15a8dfc5506fd21c3e0e7b1581eeab8394585dfccd8e78a8aeb5e5f9aea3c41f
-9535262
-El freni düzeltildi. Klasik ekrana müzik ve uygulamalar eklendi. Motor sıcaklığı kaldırıldı.
+32
+1.0.12
+8e388a754ab2601cd7bea158e040b9d71148a3ad162d64fdaa408c93820a6b22
+9944862
+Kilometre eklendi. Motor sıcaklığı bütün temalardan kaldırıldı. El freni bilgisi iyileştirildi.
