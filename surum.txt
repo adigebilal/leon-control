@@ -1,5 +1,5 @@
-26
-1.0.6
-b912af35768b155ced2a141e849883c3ff447659a9729dba6c4715f7c920d77b
-9527070
-Stüdyo, Kokpit ve Klasik ekranlarının altına emniyet kemeri eklendi.
+27
+1.0.7
+2a8c25e24aa0ffb382e0f99f330d1b149c66a70bd20ca45948828bd5299fe473
+9535262
+Kemer ve el freni yanlış görünüyorsa arabada öğretilebilir: Ayarlar, Hiworld CAN kutusu.
