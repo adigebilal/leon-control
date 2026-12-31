@@ -1,5 +1,5 @@
-29
-1.0.9
-ecebcdf12b7a1cfe8ef228c257000f8b598b99f107e8464179e63fbaaa20cda0
+31
+1.0.11
+15a8dfc5506fd21c3e0e7b1581eeab8394585dfccd8e78a8aeb5e5f9aea3c41f
 9535262
-Hiworld CAN kutusu ekranının kapanması düzeltildi.
+El freni düzeltildi. Klasik ekrana müzik ve uygulamalar eklendi. Motor sıcaklığı kaldırıldı.
