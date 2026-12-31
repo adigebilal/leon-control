@@ -1,5 +1,5 @@
-37
-1.0.17
-2fb3f64914b4df8f563079b34bd9e7bfba101853712833a3598a4eff146f26d5
-9973534
-Bir basışta iki şarkı atlama için düzeltme. Şarkı adı daha çok yerden aranır.
+38
+1.0.18
+f14f4d9dad1602c5e1c638d279c3380a679204800b97084071ed925997c6fe99
+9981726
+Müzik tanısı Android Auto programını bulur; şarkı komutu yalnızca ona gönderilir.
