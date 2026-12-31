@@ -1,5 +1,5 @@
-41
-1.0.21
-75e157f3ca4a5692c6680e81db9145ef704da100c76d9f2e4b56c351c164d5d5
+42
+1.0.22
+db415b786f3739e1f5b2b531eebc90247f2ddebd251ed7af8a44cda69084c54d
 9989918
-Araba hareket edince ekran değişmez, veriler görünmeye devam eder. Hatalara karşı koruma eklendi.
+Hız arabadan okunur, GPS yalnızca yedek. Araba hareket edince ekran değişmez. Hatalara karşı koruma eklendi.
