@@ -1,5 +1,5 @@
-44
-1.0.24
-7d5d45fb6b408f13281f888dbdcc2216174a6092a18a2d3ac4e2faebebf06fb3
-11522035
-Emniyet kemeri uyarı sesi eklendi: Ayarlar, Uyarı sesleri bölümünden dinleyip seçebilirsin.
+45
+1.0.25
+41fb022a56c88fbc5576cfa58bd57468f0c354b4631696a8b235e642496a0eb3
+11526131
+Uyarılar kırmızı yanıp söner. Motor sıcaklığı uyarısı eklendi: önce arabanın normal sıcaklığını öğrenir.
