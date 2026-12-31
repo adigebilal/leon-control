@@ -1,5 +1,5 @@
-42
-1.0.22
-db415b786f3739e1f5b2b531eebc90247f2ddebd251ed7af8a44cda69084c54d
-9989918
-Hız arabadan okunur, GPS yalnızca yedek. Araba hareket edince ekran değişmez. Hatalara karşı koruma eklendi.
+43
+1.0.23
+2a4edc712aa998acb6ad65b1127f047af3ef01f0a0712f1a9603288f234ab402
+10002206
+Müzik geri geldi: nereden çalacağını sen seçersin (Android Auto, Bluetooth, uygulama, USB).
