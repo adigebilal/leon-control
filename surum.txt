@@ -1,5 +1,5 @@
-36
-1.0.16
-8c0bace6c1110355d9c194878e647082873ab010aa46c7b40cc9cf6b3758db3f
-9969438
-Ortadaki müzik bölümü ve direksiyon şarkı tuşları artık Android Auto'yu kontrol eder.
+37
+1.0.17
+2fb3f64914b4df8f563079b34bd9e7bfba101853712833a3598a4eff146f26d5
+9973534
+Bir basışta iki şarkı atlama için düzeltme. Şarkı adı daha çok yerden aranır.
