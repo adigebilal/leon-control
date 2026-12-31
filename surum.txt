@@ -1,5 +1,5 @@
-28
-1.0.8
-ef50bc4a3d0d646a2fbbadb48bb253d9f306a9161b017283092dbd43a2bd5ad2
+29
+1.0.9
+ecebcdf12b7a1cfe8ef228c257000f8b598b99f107e8464179e63fbaaa20cda0
 9535262
-El freni ünitenin kendi servisinden de okunuyor.
+Hiworld CAN kutusu ekranının kapanması düzeltildi.
