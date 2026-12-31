@@ -1,5 +1,5 @@
-38
-1.0.18
-f14f4d9dad1602c5e1c638d279c3380a679204800b97084071ed925997c6fe99
-9981726
-Müzik tanısı Android Auto programını bulur; şarkı komutu yalnızca ona gönderilir.
+39
+1.0.19
+81e6bf0402388d88f0209715fd0b4cb33c2a9c309425bea73d477af0159a7664
+9985822
+Ayarlara Ekran kararması ve Saat düzeltmesi eklendi.
