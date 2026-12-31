@@ -1,5 +1,5 @@
-25
-1.0.5
-45467a5d8a86b3e44446a3e3afaa4a1fabcc2ecf96db0b5d731faf518cd03021
+26
+1.0.6
+b912af35768b155ced2a141e849883c3ff447659a9729dba6c4715f7c920d77b
 9527070
-Kapının sürekli açılıp kapanması düzeltildi.
+Stüdyo, Kokpit ve Klasik ekranlarının altına emniyet kemeri eklendi.
