@@ -1,5 +1,5 @@
-34
-1.0.14
-8738b597a5c66f032d4eee08b3d1f987d5834f96131eeea183a7f220812472d9
-9961246
-Klasik ekranda sadece müzik, yumuşak gece geçişi, motor sıcaklığı uyarısı kalktı, hava uyarısı sol üstte 3 saniye, direksiyondan şarkı değiştirme düzeltmesi
+35
+1.0.15
+af3744970f9be47c8ba8aa6bf2f6763f26830cc96b1a5df9f2d5401956d9e56d
+9965342
+Şarkı değiştirme düzeltmesi: komut işe yaramazsa kendiliğinden başka yoldan dener
