@@ -1,5 +1,5 @@
-27
-1.0.7
-2a8c25e24aa0ffb382e0f99f330d1b149c66a70bd20ca45948828bd5299fe473
+28
+1.0.8
+ef50bc4a3d0d646a2fbbadb48bb253d9f306a9161b017283092dbd43a2bd5ad2
 9535262
-Kemer ve el freni yanlış görünüyorsa arabada öğretilebilir: Ayarlar, Hiworld CAN kutusu.
+El freni ünitenin kendi servisinden de okunuyor.
