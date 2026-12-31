@@ -1,5 +1,5 @@
-40
-1.0.20
-5216b573d6b56c1305c3f4e1fe761580c5d64a927a4a206f5cb0e72724b80dd1
-9985822
-Müzik kontrolü kaldırıldı, tuşları ünite yönetir. Ekran gündüz kararmaz, saat kendiliğinden düzelir.
+41
+1.0.21
+75e157f3ca4a5692c6680e81db9145ef704da100c76d9f2e4b56c351c164d5d5
+9989918
+Araba hareket edince ekran değişmez, veriler görünmeye devam eder. Hatalara karşı koruma eklendi.
