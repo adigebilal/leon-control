@@ -1,5 +1,5 @@
-43
-1.0.23
-2a4edc712aa998acb6ad65b1127f047af3ef01f0a0712f1a9603288f234ab402
-10002206
-Müzik geri geldi: nereden çalacağını sen seçersin (Android Auto, Bluetooth, uygulama, USB).
+44
+1.0.24
+7d5d45fb6b408f13281f888dbdcc2216174a6092a18a2d3ac4e2faebebf06fb3
+11522035
+Emniyet kemeri uyarı sesi eklendi: Ayarlar, Uyarı sesleri bölümünden dinleyip seçebilirsin.
