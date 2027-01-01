@@ -1,5 +1,5 @@
-45
-1.0.25
-41fb022a56c88fbc5576cfa58bd57468f0c354b4631696a8b235e642496a0eb3
-11526131
-Uyarılar kırmızı yanıp söner. Motor sıcaklığı uyarısı eklendi: önce arabanın normal sıcaklığını öğrenir.
+46
+1.0.26
+02d4d5606a1eee725a2d876c62db77d46521b462334c47aac6f6e5d012b01649
+11530227
+Giderken donan devir düzeltildi; devir artık ünitenin kendi programından da alınıyor. Tanı ekranına sürüş kaydı eklendi.
