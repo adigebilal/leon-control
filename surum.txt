@@ -1,5 +1,5 @@
-49
-1.0.29
-ef0efde54d7eaa2e499bbd8f3b4ef9f08b38a733223b72c2923e4a5086be13cc
-12144770
-Yeni uyarı sesleri: kemer, kapı ve önemli uyarı. Ana ekran seçiliyse araba açılınca Leon öne gelir.
+50
+1.0.30
+82471e1350387735a31a3c78ecd8a254deafb18b594421737dd663ad963370d8
+12148866
+Giderken kemer bilgisi daha sık okunur, eski bilgiyle uyarı çalmaz. Müzikte durdur/başlat ayrı denenip seçilir.
