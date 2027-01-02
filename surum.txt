@@ -1,5 +1,5 @@
-46
-1.0.26
-02d4d5606a1eee725a2d876c62db77d46521b462334c47aac6f6e5d012b01649
+47
+1.0.27
+c6eec65c41d78d9095fc553f31439465c1258fceac4df708d1e2070ffac9354a
 11530227
-Giderken donan devir düzeltildi; devir artık ünitenin kendi programından da alınıyor. Tanı ekranına sürüş kaydı eklendi.
+El freni bütün ekranlardan kaldırıldı. Araba 5 km/h olunca sürüş ekranına geçer.
