@@ -1,5 +1,5 @@
-48
-1.0.28
-61537912fb14105a2462e590ca28a25bf05f4764df3845ae983f37a8ef649d3a
-11530227
-Açılan kapıların ve bagajın bazen görünmemesi düzeltildi.
+49
+1.0.29
+ef0efde54d7eaa2e499bbd8f3b4ef9f08b38a733223b72c2923e4a5086be13cc
+12144770
+Yeni uyarı sesleri: kemer, kapı ve önemli uyarı. Ana ekran seçiliyse araba açılınca Leon öne gelir.
