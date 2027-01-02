@@ -1,5 +1,5 @@
-47
-1.0.27
-c6eec65c41d78d9095fc553f31439465c1258fceac4df708d1e2070ffac9354a
+48
+1.0.28
+61537912fb14105a2462e590ca28a25bf05f4764df3845ae983f37a8ef649d3a
 11530227
-El freni bütün ekranlardan kaldırıldı. Araba 5 km/h olunca sürüş ekranına geçer.
+Açılan kapıların ve bagajın bazen görünmemesi düzeltildi.
